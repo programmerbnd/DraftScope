@@ -1,4 +1,3 @@
-
 Watches changes to collaborative documents in real-time, providing concurrent feedback to team members.
 
 With DraftScope, you get a lightweight tool that stays out of your way.
